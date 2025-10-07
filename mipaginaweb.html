@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Instituto Andino del Saber</title>
+  <style>
+    /* === ESTILOS GENERALES === */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: "Segoe UI", sans-serif;
+      background-color: #f5f7fa;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* === CABECERA === */
+    header {
+      background-color: #002b5b;
+      color: white;
+      padding: 20px 0;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 28px;
+      margin-bottom: 5px;
+    }
+    header p {
+      font-size: 16px;
+      opacity: 0.9;
+    }
+
+    /* === NAVEGACIÓN === */
+    nav {
+      background-color: #00509e;
+      text-align: center;
+      padding: 10px 0;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+      color: #ffcc00;
+    }
+
+    /* === SECCIÓN PRINCIPAL === */
+    main {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 20px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    section {
+      margin-bottom: 40px;
+    }
+    h2 {
+      color: #002b5b;
+      border-bottom: 2px solid #00509e;
+      display: inline-block;
+      margin-bottom: 10px;
+    }
+
+    /* === BOTÓN === */
+    button {
+      background-color: #00509e;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #003f7f;
+    }
+
+    /* === PIE DE PÁGINA === */
+    footer {
+      text-align: center;
+      background-color: #002b5b;
+      color: white;
+      padding: 15px 0;
+      margin-top: 50px;
+      font-size: 14px;
+    }
+
+    /* === RESPONSIVE === */
+    @media (max-width: 768px) {
+      nav a {
+        display: block;
+        margin: 10px 0;
+      }
+      main {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Instituto Andino del Saber</h1>
+    <p>Formando líderes con valores y conocimiento</p>
+  </header>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#mision">Misión y Visión</a>
+    <a href="#programas">Programas Académicos</a>
+    <a href="#noticias">Noticias</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <main>
+    <section id="inicio">
+      <h2>Bienvenida Institucional</h2>
+      <p>El Instituto Andino del Saber es una institución educativa comprometida con la formación integral de sus estudiantes. Promovemos el desarrollo académico, ético y social, brindando oportunidades para construir un futuro sólido y responsable.</p>
+    </section>
+
+    <section id="mision">
+      <h2>Misión y Visión</h2>
+      <p><strong>Misión:</strong> Brindar educación de calidad orientada a la innovación, la investigación y el compromiso social.</p>
+      <p><strong>Visión:</strong> Ser una institución líder en la región andina, reconocida por su excelencia académica y su aporte al desarrollo sostenible.</p>
+    </section>
+
+    <section id="programas">
+      <h2>Programas Académicos</h2>
+      <ul>
+        <li>Administración de Negocios</li>
+        <li>Ingeniería Ambiental</li>
+        <li>Educación Intercultural</li>
+        <li>Derecho y Ciencias Políticas</li>
+        <li>Tecnologías de la Información</li>
+      </ul>
+    </section>
+
+    <section id="noticias">
+      <h2>Noticias y Eventos</h2>
+      <p>📅 Próximo seminario: “Educación y tecnología en la era digital” - 20 de octubre de 2025.</p>
+      <p>🎓 Inscripciones abiertas para el ciclo 2026-I. ¡Postula ahora!</p>
+      <button onclick="mostrarMensaje()">Más información</button>
+    </section>
+
+    <section id="contacto">
+      <h2>Contáctanos</h2>
+      <p>📍 Dirección: Av. Los Sabios N° 1200 - Cusco, Perú</p>
+      <p>📧 Correo: informes@institutoandino.edu.pe</p>
+      <p☎️ Teléfono: (084) 456-789</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Instituto Andino del Saber | Todos los derechos reservados</p>
+  </footer>
+
+  <script>
+    function mostrarMensaje() {
+      alert("Gracias por tu interés. Visita nuestra oficina de admisión para más detalles.");
+    }
+  </script>
+</body>
+</html>
